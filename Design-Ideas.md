@@ -1,6 +1,5 @@
-# First design ideas
+# UML-Diagrams
 
-UML-Diagrams
 
 [One Turn](https://github.com/jkrude/Katan/files/8050861/OneTurnState.pdf)
 
