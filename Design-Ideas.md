@@ -9,3 +9,5 @@
 
 [Package composition](https://github.com/jkrude/Katan/files/8050867/Packages.pdf)
 
+[Sequence of API calls](https://github.com/jkrude/Katan/files/8079794/Settler-pages-1.pdf)
+
